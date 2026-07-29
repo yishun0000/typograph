@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sticky Navigation Exercise</title>
+    <style>
+
+        *{
+            font-family: 'Open Sans', sans-serif;
+        }
+
+        body{
+            margin: 0px;
+        }
+
+        header{
+            width: 100%;
+            background-color: #1a3e62;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        .sticky-nav{
+            background-color: #2f5378;
+            padding: 5px;
+            position: sticky;
+            top: 0px;
+        }
+
+        ul{
+            list-style: none;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        a{
+            color: white;
+            text-decoration: none;
+            
+        }
+
+        #section1{
+            background-color: rgb(239, 239, 239);
+            height: 100vh;
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+        }
+
+        #section2{
+            background-color: lightgrey;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        #section3{
+            background-color: rgb(144, 144, 144);
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        footer{
+            background-color: #1a3e62;
+            color: white;
+            padding: 5px;
+            text-align: center;
+        }
+
+        .h1,h2,h3{
+            border-bottom: 3px solid rgb(92, 176, 204);
+            padding-bottom: 20px;
+            margin: 0px;
+            font-size: 40px;
+        }
+
+        p{
+            padding-top: 10px;
+            font-size: 16px;
+        }
+
+        .sticky-nav a:hover{
+            background-color: rgb(45, 136, 45);
+            padding: 10px;
+            border-radius: 5px;
+        }
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Website Title</h1>
+    </header>
+    
+    <nav class="sticky-nav">
+        <ul>
+            <li><a href="#section1">Section 1</a></li>
+            <li><a href="#section2">Section 2</a></li>
+            <li><a href="#section3">Section 3</a></li>
+        </ul>
+    </nav>
+    
+    <section id="section1" class="content-section">
+        <h2>Section 1</h2>
+        <p>Content for section 1...</p>
+    </section>
+    
+    <section id="section2" class="content-section">
+        <h2>Section 2</h2>
+        <p>Content for section 2...</p>
+    </section>
+    
+    <section id="section3" class="content-section">
+        <h2>Section 3</h2>
+        <p>Content for section 3...</p>
+    </section>
+    
+    <footer>
+        <p>Footer content</p>
+    </footer>
+</body>
+</html>
